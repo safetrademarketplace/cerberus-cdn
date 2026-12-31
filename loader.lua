@@ -113,8 +113,7 @@ local FREE_SCRIPTS = {
     ["stealAnEgg.lua"] = true, ["wonderland.lua"] = true, ["violenceDistrict.lua"] = true, ["dqr.lua"] = true, ["RH2.lua"] = true,
     ["bridger.lua"] = true, ["theVeil.lua"] = true, ["projectSlayers2.lua"] = true, ["cloverRPG.lua"] = true,
     ["beyondNen.lua"] = true, ["standOut.lua"] = true, ["theForge.lua"] = true, ["linkStart.lua"] = true,
-    ["eleons.lua"] = true, ["fourBlues.lua"] = true, ["calamity.lua"] = true,
-    ["ninjaCivilization.lua"] = true
+    ["eleons.lua"] = true, ["fourBlues.lua"] = true, ["calamity.lua"] = true
 }
 
 local LUARMOR_SDK_URL   = "https://sdkapi-public.luarmor.net/library.lua"
