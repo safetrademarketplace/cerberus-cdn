@@ -899,7 +899,7 @@ end
 
 local PAID_SLIDES = {
     heroSlide("QUICK TIP", "Have you tried the\nChimera " .. gold("executor") .. "?",
-        "It's a Roblox executor with a free three-day trial. On it you'd skip this wait and never need a key for Cerberus."),
+        "It's a Roblox executor with a free four-day trial. On it you'd skip this wait and never need a key for Cerberus."),
     benchmarkSlide,
 }
 
@@ -1155,13 +1155,13 @@ local function boot()
             if code == "NO_KEY" then
                 fail({
                     title = "No key found", pill = "NO KEY",
-                    body = "This script needs a Cerberus key, and we couldn't find one.\n\nRun it on Chimera instead — it has a free three-day trial and needs no key. Or get a key from our Discord and set script_key before running the loader.",
+                    body = "This script needs a Cerberus key, and we couldn't find one.\n\nRun it on Chimera instead — it has a free four-day trial and needs no key. Or get a key from our Discord and set script_key before running the loader.",
                     buttons = { chimeraBtn, getKeyBtn, closeBtn },
                 })
             else
                 fail({
                     title = "Key not valid", pill = "KEY",
-                    body = "Your key didn't pass verification (" .. tostring(code) .. "). It may be expired, reset, or for a different plan.\n\nSkip keys for good: run it on Chimera, which has a free three-day trial. Or get a fresh key from our Discord.",
+                    body = "Your key didn't pass verification (" .. tostring(code) .. "). It may be expired, reset, or for a different plan.\n\nSkip keys for good: run it on Chimera, which has a free four-day trial. Or get a fresh key from our Discord.",
                     buttons = {
                         chimeraBtn,
                         getKeyBtn,
@@ -1189,7 +1189,7 @@ local function warnUnsupported(name)
         title = name .. " isn't supported",
         pill = "UNSUPPORTED",
         body = "Cerberus doesn't work properly on " .. name .. " — it's missing things our scripts need, so features will break or nothing will load.\n\n"
-            .. "Switch to the Chimera executor instead. It has a free three-day trial and runs every Cerberus script.",
+            .. "Switch to the Chimera executor instead. It has a free four-day trial and runs every Cerberus script.",
         option = {
             text = "Don't show this again",
             failText = "Couldn't save — this executor can't write files",
